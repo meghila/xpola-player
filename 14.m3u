@@ -21,3 +21,5 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_011/Stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/VEb631f.png", TV2.dz
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/canal_algerie/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/EQTGCbm.png", TV3
+http://edge01.cdn.omxx.net/live/ar/dz/xx/a3/index.m3u8
